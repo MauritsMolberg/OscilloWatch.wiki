@@ -1,4 +1,9 @@
+This page explains all the results that can be saved to the results CSV file for each segment.
+
+---
+
 ## Basic results
+These results are always saved, as long as the setting `store_csv` is set to True.
 
 * `Segment` Segment number, counting from 0
 * `Timestamp` Timestamp from the data frame containing the first sample in the segment, not including padding samples. Seconds into the signal in snapshot analysis mode, date and time in real-time mode.
@@ -14,6 +19,7 @@
 ---
 
 ## Advanced results
+These results are intended for advanced users and are only saved if the setting `include_advanced_results` is set to True.
 
 * `Initial amplitude` The first non-zero value that is not removed for being part of a short consecutive sequence in the row.
 * `Final amplitude` The lase non-zero value that is not removed for being part of a too short consecutive sequence in the row.
